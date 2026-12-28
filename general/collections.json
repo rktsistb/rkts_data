@@ -11112,7 +11112,7 @@
         "notes": {
             "handlist_Handlist Available": "true",
             "images_Images Available": "true",
-            "text_Text Available": "false",
+            "text_Text Available": "true",
             "numberoflines": "7"
         },
         "constituents": [
@@ -52476,7 +52476,7 @@
         "collection_base": "",
         "collection_base_url": "",
         "notes": {
-            "handlist_Handlist Available": "false",
+            "handlist_Handlist Available": "true",
             "images_Images Available": "false",
             "text_Text Available": "false"
         },
