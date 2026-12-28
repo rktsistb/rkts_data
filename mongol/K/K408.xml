@@ -32,13 +32,13 @@
     <coll>Mpk</coll>
     <ref>Mpk53</ref>
     <rnb>53</rnb>
-    <mng>čoγ-tu niγuča badaranggui ḍakini-&lt;yin&gt; / dandir-a-yin qaγan,</mng>
-    <tib></tib>
-    <skt></skt>
+    <mng>čoγ-tu niγuča badarangγui ḍakini-&lt;yin&gt; / dandir-a-yin qaγan,</mng>
+    <tib/>
+    <skt/>
     <coloph>hindkeg-ün ubadini gay-a ṱar-a kiged, töbed-ün kelemürči sakilig-un ayaγ-qa tegimlig belge bilig-/tü orčiγulbai. mongγol-un kelen-tür kündga odser manǰusiri banḍida-tur dulduyidču, mati badr-a sagar-a siri badir-a / toyin čorǰi orčiγulbai. , .</coloph>
-    <colophTitle></colophTitle>
-    <margin></margin>
-    <note></note>
+    <colophTitle/>
+    <margin/>
+    <note/>
     <locations>
       <location>
         <setid>MWMpk</setid>
@@ -46,14 +46,15 @@
         <sec>1</sec>
         <debp>60</debp>
         <debf>a</debf>
-        <debl></debl>
+        <debl/>
         <finp>60</finp>
         <finf>b</finf>
-        <finl></finl>
+        <finl/>
       </location>
     </locations>
     <translators/>
     <bampos/>
     <chapters/>
   </item>
+  <item><coll>Mhh</coll><ref>Mhh53</ref><rnb>53</rnb><mng>čoγtu niγuča badarangγui dagini-yin dandir-a-yin qaγan</mng><tib/><skt/><coloph>hindkeg-ün ubadini gay-a dar-a kiged: töbed-ün kelemürči sakiliγ-un ayaγ-q-a tekimlig belge bilig-tü orčiγulbai:: mongγol-un kelen-dür künga ooser mañju siri bandida-dur dulduyidču: mati badr-a sagar-a siri badr-a toyin čorji orčiγulbai:: : ::</coloph><colophTitle/><margin/><note/><locations><location><setid>MWMhh</setid><vol>1Mhh003</vol><sec>1</sec><debp>189</debp><debf>a</debf><debl/><finp>190</finp><finf>b</finf><finl/></location></locations><translators/><bampos/><chapters/></item>
 </catalog>
