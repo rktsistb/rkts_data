@@ -32,13 +32,13 @@
     <coll>Mpk</coll>
     <ref>Mpk108</ref>
     <rnb>108</rnb>
-    <mng>čoγ-tu niguča saran-u dusul neretü dandiras-un. / qaγan.</mng>
-    <tib></tib>
-    <skt></skt>
+    <mng>čoγ-tu niguča saran-u dusul neretü dandiras-un qaγan.</mng>
+    <tib/>
+    <skt/>
     <coloph>egüni hindkeg-ün kelen-eče töbed-ün ayalγu-stur brangui ǰ"iny-a ragčiḓa kelemürči orčiγuluγsan bolai. / mongγol-un kelen-tür toyin čorǰi orčiγubai.</coloph>
-    <colophTitle></colophTitle>
-    <margin></margin>
-    <note></note>
+    <colophTitle/>
+    <margin/>
+    <note/>
     <locations>
       <location>
         <setid>MWMpk</setid>
@@ -46,10 +46,10 @@
         <sec>1</sec>
         <debp>61</debp>
         <debf>a</debf>
-        <debl></debl>
+        <debl/>
         <finp>80</finp>
         <finf>b</finf>
-        <finl></finl>
+        <finl/>
       </location>
     </locations>
     <translators/>
