@@ -54,13 +54,13 @@
     <coll>Mpk</coll>
     <ref>Mpk540</ref>
     <rnb>540</rnb>
-    <mng>qutuγ-tu / bilig-ün činadu kürügsen arban naiman mingγan silüg-tü kemegdekü yeke kölgen sudur, ,</mng>
-    <tib></tib>
-    <skt></skt>
-    <coloph></coloph>
-    <colophTitle></colophTitle>
-    <margin></margin>
-    <note></note>
+    <mng>qutuγ-tu bilig-ün činadu kürügsen arban naiman mingγan silüg-tü kemegdekü yeke kölgen sudur, ,</mng>
+    <tib/>
+    <skt/>
+    <coloph/>
+    <colophTitle/>
+    <margin/>
+    <note/>
     <locations>
       <location>
         <setid>MWMpk</setid>
@@ -68,10 +68,10 @@
         <sec>1</sec>
         <debp>1</debp>
         <debf>b</debf>
-        <debl></debl>
+        <debl/>
         <finp>55</finp>
         <finf>a</finf>
-        <finl></finl>
+        <finl/>
       </location>
       <location>
         <setid>MWMpk</setid>
@@ -79,14 +79,15 @@
         <sec>1</sec>
         <debp>1</debp>
         <debf>b</debf>
-        <debl></debl>
+        <debl/>
         <finp>45</finp>
         <finf>a</finf>
-        <finl></finl>
+        <finl/>
       </location>
     </locations>
     <translators/>
     <bampos/>
     <chapters/>
   </item>
+  <item><coll>Mhh</coll><ref>Mhh540</ref><rnb>540</rnb><mng>qutuγ-tu bilig-ün činadu kürügsen arban naiman mingγan silüg-tü kemegdekü yeke kölgen sudur</mng><tib/><skt/><coloph>bilig-ün činadu kürügsen arban naiman mingγan silüg-tü-eče toγtuγal-un qaγalγ-a-dur ororqui arban ǰirγuduγar ǰüil bolai:: : :: tegüsbe:: : :: mang gha lam::</coloph><colophTitle/><margin/><note/><locations><location><setid>MWMhh</setid><vol>1Mhh043</vol><sec>1</sec><debp>1</debp><debf>b</debf><debl/><finp>159</finp><finf>b</finf><finl/></location><location><setid>MWMhh</setid><vol>1Mhh044</vol><sec>1</sec><debp>1</debp><debf>b</debf><debl/><finp>156</finp><finf>b</finf><finl/></location></locations><translators/><bampos/><chapters/></item>
 </catalog>
